@@ -1,11 +1,5 @@
 (function () {
   document.documentElement.classList.add("js");
-  var onSiteHost = /\.github\.io$/.test(location.hostname) && location.pathname.indexOf("/site/") === -1;
-  if (onSiteHost) {
-    document.querySelectorAll(".app-link").forEach(function (link) {
-      link.href = "https://github.com/Frazeskaros/av-schematic";
-    });
-  }
   var nav = document.querySelector(".nav");
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
