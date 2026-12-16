@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple AV — Draw the room</title>
+  <meta name="description" content="Simple AV is a schematic drawing tool for audio-visual rooms. Place equipment, route numbered cables, and export the IP list, bill of materials, cable schedule, and rack.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 7h6.5a2 2 0 0 1 2 2V17M14 12h6' fill='none' stroke='%232f6fed' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#drawing">Skip to the drawing</a>
+  <header class="nav">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h6.5a2 2 0 0 1 2 2V17"/><path d="M14 12h6"/></svg>
+      Simple AV
+    </a>
+    <nav class="nav-links" aria-label="Page">
+      <a href="#drawing">Drawing</a>
+      <a href="#devices">Devices</a>
+      <a href="#records">Records</a>
+      <a href="#reports">Reports</a>
+      <a href="#company">Company</a>
+    </nav>
+    <a class="nav-cta app-link" href="../index.html">Open the app</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <p class="kicker">Audio-visual schematics</p>
+        <h1>Draw the room. Leave with the lists.</h1>
+        <p class="lede">Simple AV is a drawing tool for huddle rooms, boardrooms, and the rack behind them. Place the equipment, route the cables, and keep the IP address, the serial number, and the U position on the same page. Export gives you a PDF and an Excel file.</p>
+        <div class="hero-actions">
+          <a class="btn primary app-link" href="../index.html">Open Simple AV</a>
+          <a class="btn ghost" href="#drawing">See a huddle room</a>
+        </div>
+        <ul class="signals" aria-label="Signal colors">
+          <li><i style="background:#3b82f6"></i>HDMI</li>
+          <li><i style="background:#db2777"></i>SDI</li>
+          <li><i style="background:#8b5cf6"></i>HDBaseT</li>
+          <li><i style="background:#16a34a"></i>Ethernet</li>
+          <li><i style="background:#d97706"></i>Audio</li>
+          <li><i style="background:#0891b2"></i>USB</li>
+          <li><i style="background:#dc2626"></i>RS-232</li>
+          <li><i style="background:#0f766e"></i>Dante</li>
+          <li><i style="background:#c026d3"></i>IR</li>
+          <li><i style="background:#ca8a04"></i>Power</li>
+        </ul>
+      </div>
+      <figure class="stage wide">
+        <div class="frame" id="hero-frame">
+          <div class="frame-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="frame-title">Huddle Room — Simple AV</span>
+            <div class="switch" role="group" aria-label="Screenshot theme">
+              <button type="button" data-shot="light" class="on" aria-pressed="true">Light</button>
+              <button type="button" data-shot="dark" aria-pressed="false">Dark</button>
+            </div>
+          </div>
+          <div class="shots">
+            <img src="shots/editor-light.png" width="1440" height="900" alt="Simple AV in light mode, showing a huddle room schematic. A laptop, media player, and camera feed an HDMI matrix, then HDBaseT extenders, then two displays. A network switch connects the transmitters, a control processor, and a touch panel.">
+            <img class="dark" src="shots/editor-dark.png" width="1440" height="900" alt="The same huddle room schematic in dark mode, with the HDMI matrix selected and its IP address shown in the properties panel.">
+          </div>
+        </div>
+        <figcaption class="caption">A sample huddle room: 13 devices, 13 numbered cables, and the properties of the matrix on the right. The footer still says “13 to check” because those cables do not have a length yet.</figcaption>
+      </figure>
+      <div class="stats wrap">
+        <div><strong>22</strong><span>devices in the library, before you add your own</span></div>
+        <div><strong>11</strong><span>signal colors, on the cable and on the port</span></div>
+        <div><strong>PDF + Excel</strong><span>for the IP list, materials, cables, and rack</span></div>
+        <div><strong>One company</strong><span>everyone opens the same drawings</span></div>
+      </div>
+    </section>
+
+    <section class="band" id="drawing">
+      <div class="wrap">
+        <p class="index reveal">01 — The drawing</p>
+        <h2 class="reveal">Cables that move when the device moves.</h2>
+        <p class="prose reveal">Drag equipment onto the page. A cable leaves a port, turns only at right angles, and gets out of the way. Select it and drag the squares to shift a segment, or set the type, the length in meters, and the connector in the properties. The number sits on the line.</p>
+        <div class="steps reveal">
+          <article class="step"><em>01</em><h3>Open a project</h3><p>The home page lists the drawings shared by your company. Start a new one, or open the room you left yesterday.</p></article>
+          <article class="step"><em>02</em><h3>Place the gear</h3><p>Search the library, star the devices you reach for, or make a device the library does not have.</p></article>
+          <article class="step"><em>03</em><h3>Connect the ports</h3><p>Press C and drag from the output to the input it feeds. Colors follow the signal, so a mismatch is visible.</p></article>
+          <article class="step"><em>04</em><h3>Export the job</h3><p>SVG or PNG for the drawing. A PDF and an Excel file for the lists the install needs.</p></article>
+        </div>
+        <ul class="points reveal">
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>Sheets.</b> Extra pages live on the tabs in the footer. A device belongs to the sheet you put it on.</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>Floor plan.</b> Drop an image on the page, set its width in meters, and a cable can take its length from the drawing.</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>Sections and notes.</b> Right-click the page to mark a zone or leave a note for the next person.</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>Find.</b> Ctrl+F looks up a device by name or IP and brings it onto the screen.</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>Check.</b> The drawing flags a missing length, two devices on the same IP, a signal run into the wrong kind of port, and two cables on one input.</span></li>
+        </ul>
+        <div class="keys reveal" aria-label="Shortcuts">
+          <span><kbd>V</kbd> Select</span>
+          <span><kbd>C</kbd> Connect</span>
+          <span><kbd>H</kbd> Pan</span>
+          <span><kbd>Ctrl+F</kbd> Find</span>
+          <span><kbd>Ctrl+S</kbd> Save</span>
+          <span><kbd>Ctrl+0</kbd> Fit</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="devices" style="padding-top:0">
+      <div class="wrap split top">
+        <figure class="shot-card slim reveal">
+          <img src="shots/library.png" alt="The device library, with HDMI Matrix, Monitor, DSP, Touch Panel, and Network Switch starred under Favorites, and the universal database listed underneath.">
+          <figcaption>Favorites stay at the top. The universal database is on every company.</figcaption>
+        </figure>
+        <div>
+          <p class="index reveal">02 — Devices</p>
+          <h2 class="reveal">A library that already knows the room.</h2>
+          <p class="prose reveal">Twenty-two devices ship with the program: displays, sources, routing, extenders, network, audio, control, and power. Star one and it stays under Favorites. A device you create is shared with your company. The universal database is shared with every company, and the owner is the one who changes it.</p>
+          <div class="cats reveal">
+            <article class="cat" style="--swatch:#2563eb"><strong>Displays</strong><span>Monitor, projector, LED wall</span></article>
+            <article class="cat" style="--swatch:#7c3aed"><strong>Sources</strong><span>Media player, laptop, Blu-ray, camera, wireless share</span></article>
+            <article class="cat" style="--swatch:#4f46e5"><strong>Routing</strong><span>HDMI matrix, switch, distribution amp</span></article>
+            <article class="cat" style="--swatch:#9333ea"><strong>Extension</strong><span>HDBaseT transmitter and receiver</span></article>
+            <article class="cat" style="--swatch:#059669"><strong>Network</strong><span>Network switch, eight ports</span></article>
+            <article class="cat" style="--swatch:#d97706"><strong>Audio</strong><span>DSP, amplifier, speaker, microphone</span></article>
+            <article class="cat" style="--swatch:#e11d48"><strong>Control</strong><span>Controller, touch panel, video codec</span></article>
+            <article class="cat" style="--swatch:#ca8a04"><strong>Power</strong><span>One inlet and four outlets</span></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="records" style="padding-top:10px">
+      <div class="wrap split top">
+        <div>
+          <p class="index reveal">03 — The record</p>
+          <h2 class="reveal">A box on the page, and the gear it stands for.</h2>
+          <p class="prose reveal">Select a device and the properties panel shows the name, model, addresses, and every port: what is connected, and what is still open. Double-click it for the rest of the record.</p>
+          <ul class="points reveal">
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>Network.</b> IP address, subnet mask, gateway, and MAC. New devices can start from the room defaults.</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>Identity.</b> Manufacturer, model, serial number, firmware, location, and a link to the product page.</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>Rack.</b> Name the rack, set the U position and the height. U1 is at the bottom. The rack view draws the elevation.</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>Ports.</b> Right-click a device to edit its ports, or to lock it so it stays put while you route around it.</span></li>
+          </ul>
+        </div>
+        <figure class="shot-card slim reveal">
+          <img src="shots/inspector.png" alt="Properties for an HDMI matrix: model 4×4, IP 192.168.1.50, subnet 255.255.255.0, gateway 192.168.1.1, and serial SN-000123.">
+          <figcaption>The matrix, selected. Addresses stay with the device, not in a separate spreadsheet.</figcaption>
+        </figure>
+      </div>
+      <figure class="stage wide reveal" style="margin-top:36px">
+        <div class="frame">
+          <img src="shots/details.png" width="1440" height="900" alt="The equipment details dialog over the schematic, with fields for name, manufacturer, model, serial number, IP address, subnet mask, gateway, MAC address, location, firmware, product page, and notes.">
+        </div>
+        <figcaption class="caption">Double-click opens the full record. Empty fields keep their prompts, so it is obvious what still needs filling in.</figcaption>
+      </figure>
+    </section>
+
+    <section class="band" id="reports" style="padding-top:20px">
+      <div class="wrap">
+        <p class="index reveal">04 — Reports</p>
+        <h2 class="reveal">The drawing already knows the paperwork.</h2>
+        <p class="prose reveal">Export report asks what you need. You get a PDF and an Excel file. Choose all of them and the PDF holds every list, and the workbook has a sheet for each.</p>
+        <div class="report-list reveal">
+          <article class="report"><b>IP list</b><span>Name, type, IP, subnet mask, gateway, and MAC.</span></article>
+          <article class="report"><b>Bill of materials</b><span>The equipment, and how many cables of each type.</span></article>
+          <article class="report"><b>Cable schedule</b><span>Number, type, length, connector, and both ends.</span></article>
+          <article class="report"><b>Rack</b><span>The elevation in the PDF, and the U positions in Excel.</span></article>
+        </div>
+      </div>
+      <figure class="stage wide reveal">
+        <div class="frame">
+          <img src="shots/export.png" width="1440" height="900" alt="The export report dialog, offering an IP list, a bill of materials, a cable schedule, the rack, or all of them. Each choice produces a PDF and an Excel file.">
+        </div>
+        <figcaption class="caption">One choice. A PDF for the page, and Excel for the list you still have to edit.</figcaption>
+      </figure>
+      <div class="wrap">
+        <div class="sheet reveal">
+          <div><small>Title block</small><strong>Bottom right of every PDF</strong></div>
+          <p>Company logo, name, address, phone, and email. They stay with the browser.</p>
+          <p>Client, revision, date, author, and who checked it. They stay with this schematic, and so does the client logo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="company" style="padding-top:10px">
+      <div class="wrap company">
+        <div>
+          <p class="index reveal">05 — The company</p>
+          <h2 class="reveal">The room is not one person’s file.</h2>
+          <p class="prose reveal">Sign in with an email. The home page is the company’s drawings, and everyone in that company sees the same list. An admin adds the rest of the people and sets the company name, address, and phone that print on the title block. The owner gives each client its first admin, and can see how many people and drawings that client has.</p>
+          <p class="prose reveal">Drawings are saved with the company, so the next person opens the project instead of a copy. Preferences — cable prefix, signal colors, and the room’s subnet and gateway — stay in the browser you are working in.</p>
+        </div>
+        <aside class="panel reveal">
+          <h3>Who sees what</h3>
+          <p>Three roles, and the library follows them.</p>
+          <ol>
+            <li>A user opens the drawings and works on them.</li>
+            <li>An admin adds people and edits the company.</li>
+            <li>The owner starts a client and keeps the universal devices.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="dark-band" id="dark">
+      <div class="wide">
+        <p class="index reveal">Also at night</p>
+        <h2 class="reveal">The same drawing, in the other theme.</h2>
+        <p class="prose reveal">Dark mode is in the toolbar and in the View menu. It covers the page, the library, the properties, and the cables. The signal colors stay the ones you set.</p>
+        <figure class="stage reveal" style="width:100%">
+          <div class="frame">
+            <img src="shots/editor-dark.png" width="1440" height="900" alt="Simple AV in dark mode with the huddle room schematic, favorites in the library, and the HDMI matrix properties open.">
+          </div>
+          <figcaption class="caption">Favorites on the left, the matrix selected, the rest of the room still on the sheet.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="close">
+      <div class="wrap">
+        <p class="kicker">Simple AV</p>
+        <h2>Open a project and draw the room.</h2>
+        <p>The first account names the company. After that, sign in, pick a drawing, and start from the library or from the sample huddle room in the File menu.</p>
+        <div class="hero-actions">
+          <a class="btn primary app-link" href="../index.html">Open Simple AV</a>
+          <a class="btn ghost" href="#top">Back to the top</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>Simple AV — schematics for audio-visual rooms.</span>
+    <a class="app-link" href="../index.html">Open the app</a>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>
